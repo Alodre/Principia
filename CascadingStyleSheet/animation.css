@@ -1,0 +1,27 @@
+@keyframes flare-beep {
+
+    0% {
+        opacity: 0.5;
+        transform: scale(0.95);
+    }
+
+    50% {
+        opacity: 0.75;
+        transform: scale(1.05);
+    }
+
+    100% {
+        opacity: 0.5;
+        transform: scale(0.95);
+    }
+}
+
+@keyframes ambient-float {
+    from {
+        transform: translate(0, 0);
+    }
+
+    to {
+        transform: translate(var(--drift-x), var(--drift-y));
+    }
+}

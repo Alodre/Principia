@@ -1,5 +1,6 @@
 # Local-only third-party fonts
 Fonts/local/*
 
-# Local configuration and API credentials
+# Local configuration and APIs and credentials
 JavaScript/local/*
+.vs/*

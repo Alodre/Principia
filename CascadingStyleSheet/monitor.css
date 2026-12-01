@@ -1,0 +1,29 @@
+#monitor-screen {
+    position: fixed;
+    inset: 0;
+
+    display: none;
+
+    padding: 2rem;
+    z-index:  1;
+}
+
+#monitor-screen.is-open {
+    display: grid;
+}
+
+.dashboard {
+    position: relative;
+    top: 250px;
+    left: 900px;
+    padding: 40px;
+    
+    z-index: 1;
+}
+
+.weightcard {
+    position: absolute;
+
+    top: 500px;
+    left: 0px;
+}
